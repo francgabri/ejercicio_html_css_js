@@ -1,0 +1,103 @@
+*{
+
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    text-align: center;   
+    background-color: rgb(67, 110, 3);
+    color: white;
+    padding: 20px;
+   
+}
+
+main{
+    flex: 1;
+    background-color:  rgb(238, 238, 238);
+    display: flex;
+    justify-content: space-around;
+}
+section{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    color: green;
+    width: 55%;
+    text-align: center;
+    border-radius: 10px;
+}
+div{
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+    margin: 15px;
+    color: black;
+    text-align: center;
+    p{
+        color: rgb(32, 158, 49) ;
+    }
+    button{
+        
+        background-color: rgb(32, 158, 49);
+        color: white;
+        border-radius: 5px;
+        height: 30px;
+        width: 70px;
+    }
+}
+aside{
+    margin-top: 20px;
+    width: 35%;
+    height: 60%;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 10px;
+    h1{
+       color: green; 
+    }
+    button{
+        height: 30px;
+        width: 90%;
+        margin: 20px;
+        background-color: rgb(138, 40, 40);
+        color: white;
+        border-radius: 5px;
+    }
+    .carrito-element{
+        background-color: rgb(218, 219, 221);
+        border-radius: 10px;
+        
+    }
+}
+
+footer{
+    
+    align-items: center;
+    text-align: center;
+    background-color: rgb(63 ,110 ,3);
+    color: white;
+    padding: 20px;
+    
+}
+
+@media (max-width: 768px) {
+    main{
+        
+        flex-direction: column;
+       align-items: center;
+    }
+    section{
+        width: 95%;
+    }
+    aside{
+        width: 95%;
+        margin-bottom: 10px;
+    }
+ }

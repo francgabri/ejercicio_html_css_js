@@ -1,0 +1,61 @@
+:root{
+    --color-naranja: rgb(255, 153, 0);
+    --color-rojo: rgb(94, 9, 27);
+}
+
+h1{
+    font-size: 40px;
+    color: var(--color-rojo);
+}
+h2{
+    font-size: 40px;
+    color: var(--color-rojo);
+}
+h3{
+    color: var(--color-rojo);
+}
+body{
+    margin-bottom: 400px;
+    font-family: sans-serif;
+    background-color: rgb(255, 214, 72);
+    text-align: center;
+}
+div{
+    margin-top: 12px;
+    
+}
+.parrafo-especial{
+    color: var(--color-naranja);
+}
+b{
+    color:var(--color-rojo);
+}
+.masa{
+    
+    font-weight: lighter;
+
+}
+#formulario{
+    color: var(--color-naranja);
+    
+}
+ol,ul{
+    text-align: start;
+    color: var(--color-rojo);
+}
+li{
+    color:var(--color-naranja);
+}
+
+.ultima-caja{
+    background-color: var(--color-naranja);
+    border: 7px solid var(--color-rojo);
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 14px;
+    
+    
+}

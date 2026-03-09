@@ -1,0 +1,81 @@
+body{
+    background-color:#0A1828;
+    margin: 0;
+    margin-bottom: 400px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+h1{
+    color: #178582;
+}
+h3{
+    color:#BFA181 ;
+}
+
+
+.flex-box{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+.flex-box div {
+    width: 250px;
+    padding: 20px;
+    border-radius: 14px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caja1 { background-color: #178582; }
+.caja2 { background-color: aquamarine; }
+.caja3 { background-color: aqua; }
+
+.flex-box div:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 2px 2px 8px #010305;
+}
+
+img{
+    border-radius: 14px;
+    /* margin: 20px; */
+}
+
+.grid-box {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.grid-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+}
+
+@media (max-width: 768px) {
+    .flex-box {
+        flex-direction: column;
+        align-items: center;
+    }
+    .flex-box div {
+        width: 90%;
+    }
+    .grid-box {
+        grid-template-columns: minmax(220px, 1fr);
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    .flex-box {
+        flex-wrap: wrap;
+    }
+    .flex-box div {
+        width: 45%;
+    }
+    .grid-box {   
+        grid-template-columns: repeat(2,minmax(220px,1fr));
+    }
+}
